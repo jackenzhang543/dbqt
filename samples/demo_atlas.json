@@ -1,0 +1,15 @@
+{
+  "width": 64,
+  "height": 64,
+  "name": "demoDB",
+  "imagePath": "demo.png",
+  "SubTexture": [
+    {
+      "name": "sprite",
+      "x": 0,
+      "y": 0,
+      "width": 64,
+      "height": 64
+    }
+  ]
+}

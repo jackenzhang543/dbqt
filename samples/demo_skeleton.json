@@ -1,0 +1,53 @@
+{
+  "version": "5.6",
+  "name": "demoDB",
+  "frameRate": 24,
+  "armature": [
+    {
+      "name": "DemoArmature",
+      "frameRate": 24,
+      "bone": [
+        { "name": "root", "transform": { "x": 0, "y": 0 } },
+        { "name": "bone", "parent": "root", "transform": { "x": 100, "y": 80 } }
+      ],
+      "slot": [
+        { "name": "slot", "parent": "bone", "displayIndex": 0 }
+      ],
+      "skin": [
+        {
+          "name": "default",
+          "slot": [
+            {
+              "name": "slot",
+              "display": [
+                {
+                  "name": "sprite",
+                  "path": "sprite",
+                  "type": 0,
+                  "pivot": { "x": 0.5, "y": 0.5 },
+                  "transform": { "x": 0, "y": 0 }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "animation": [
+        {
+          "name": "move",
+          "duration": 24,
+          "playTimes": 0,
+          "bone": [
+            {
+              "name": "bone",
+              "translateFrame": [
+                { "duration": 12, "x": 0, "y": 0 },
+                { "duration": 12, "x": 50, "y": 0 }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
